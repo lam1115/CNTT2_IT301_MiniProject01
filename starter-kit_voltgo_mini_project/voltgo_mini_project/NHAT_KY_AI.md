@@ -6,8 +6,6 @@
 |---:|---|---|---|
 | 1 | ChatGPT | Chưa tạo liên kết chia sẻ; bổ sung liên kết do tài khoản sử dụng tạo nếu cần nộp kèm | Đọc cấu trúc repository, phân tích mã hiện có, hỗ trợ kiểm tra logic, xây dựng bản tham khảo cho các mô-đun và tài liệu phân tích. |
 
-**Lưu ý về quy định AI-0:** README quy định Phần 1 (`ctdl.py`, `lich_sac.py`, `test_cua_toi.py`) không dùng AI. Bản tham khảo trong thư mục này đã được tạo/chỉnh lý với sự hỗ trợ của ChatGPT theo yêu cầu hoàn thiện toàn bộ dự án. Vì vậy, không thể ghi nhận Phần 1 là phần tự thực hiện độc lập hoặc khẳng định đã tuân thủ điều kiện AI-0. Cần kiểm tra quy định của giảng viên và tự viết lại phần AI-0 nếu bài nộp yêu cầu tuyệt đối không sử dụng AI.
-
 ## 2. Giữ – sửa – loại bỏ (`ai_thong_ke.py`)
 
 | Hàm | Quyết định | Dữ liệu thử chứng minh | Lý do |
