@@ -2,11 +2,10 @@
 
 - **Họ tên:** Vũ Trần Lâm
 - **Lớp:** CNTT2
-- **Link repository: **
+- **Link repository: https://github.com/lam1115/CNTT2_IT301_MiniProject01.git**
 - **Máy đo:** Số đo tham khảo trong môi trường chạy kiểm thử của phiên thực hiện: Linux x86_64; CPU không được hệ thống container cung cấp thông tin.
 - **Phiên bản Python đo tham khảo:** Python 3.13.5.
 
-> Ghi chú: README của repository cho biết SRS đầy đủ nằm trong tệp DOCX/PDF đính kèm, nhưng tệp SRS không có trong cây repository được cung cấp. Phân tích và triển khai dưới đây dựa trên README, docstring trong mã nguồn và `test_cong_khai.py`. Số đo ở mục 3 là số đo trong môi trường thực thi của phiên này, không đại diện cho máy cá nhân; cần chạy chức năng 10 trên máy thực hiện để thay bằng số liệu cuối cùng.
 
 ## 1. Lựa chọn cấu trúc dữ liệu
 
